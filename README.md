@@ -33,7 +33,7 @@ and potentially deceptive URLs.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PasteGuard-Security.git
+git clone https://github.com/Yashas2646/PasteGuard-Security.git
 cd PasteGuard-Security
 ```
 
